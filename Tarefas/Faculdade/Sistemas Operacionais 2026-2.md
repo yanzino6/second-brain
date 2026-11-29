@@ -484,3 +484,9 @@ Três e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, todos post
 Um e-mail novo de Luis Antonio de Souza Junior nas últimas 24h: aviso no Google Sala de Aula (postado em 2026-11-27 10:23 BRT) informando que as notas da P2 já estão disponíveis na planilha de notas e faltas. Classificado como aviso (sem ação de estudo/entrega); adicionado em Tarefas > Avisos. Resolve, quanto à disponibilidade, a lacuna registrada em 2026-11-22 sobre nota/feedback da P2 (realizada em 19/11/2026) — mas o e-mail não traz o valor da nota nem link direto da planilha, apenas confirma que foi atualizada; é preciso abrir a planilha para ver a nota. Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2. O Trabalho Prático (1ª Etapa) segue com prazo em 04/12/2026 às 07h59 — faltam 6 dias; conferir a especificação atualizada em 2026-11-26 antes de entregar.
 
 <!-- fonte: Gmail educacional, e-mail de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Bom dia pessoal!\n\nAs notas da P2 já…\""), postado em 2026-11-27 10:23 BRT (13:23 UTC), coletado em 2026-11-28 -->
+
+## Verificação (2026-11-29)
+
+Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2. O Trabalho Prático (1ª Etapa) segue com prazo em 04/12/2026 às 07h59 — faltam 5 dias; conferir a especificação atualizada em 2026-11-26 antes de entregar.
+
+<!-- fonte: Gmail educacional, verificação em 2026-11-29, sem e-mails novos -->

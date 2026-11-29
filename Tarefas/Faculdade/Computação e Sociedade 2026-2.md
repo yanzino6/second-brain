@@ -361,3 +361,9 @@ Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) n
 Um e-mail novo de Saulo Bortolon nas últimas 24h (postado em 2026-11-27 16:52 BRT): aviso combinando (1) ausência de cobrança de frequência na semana que vem (segunda e sexta, por cálculo de calendário: 30/11 e 04/12) — ele estará na sala com bolinho e café, disponível para conversa informal, sem obrigatoriedade — e (2) instruções de execução do trabalho "Observatório de Egressos": preencher um questionário do Google Forms para cada aluno pesquisado, preencher colunas específicas (M, N e O) da planilha "IngressantesPorCurso_2005_2026_CT_Publico" com links de PDFs do Lattes/LinkedIn (e compartilhar acesso de visualização com saulo.bortolon@ufes.br), e preencher a planilha de escolha de turmas com quem fez os dados de cada turma (não obrigatório). Classificado como aviso (a parte de frequência) e execução (a parte do Observatório de Egressos, que elabora/detalha tarefas já registradas); adicionado em Tarefas > Avisos e Tarefas > Execução, com nova lacuna sobre se a planilha de PDFs é a mesma já referida em 2026-11-06. O TP1 (prazo 2026-10-05) segue vencido há 54 dias, sem confirmação de entrega, nota ou feedback.
 
 <!-- fonte: Gmail educacional, e-mail de Saulo Bortolon no Google Sala de Aula ("Novo comunicado: \"Pessoal,\n\nna semana que vem (tanto na…\""), postado em 2026-11-27 16:52 BRT (19:52 UTC), coletado em 2026-11-28 -->
+
+## Verificação (2026-11-29)
+
+Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) nas últimas 24h. O TP1 (prazo 2026-10-05) segue vencido há 55 dias, sem confirmação de entrega, nota ou feedback.
+
+<!-- fonte: Gmail educacional, verificação em 2026-11-29, sem e-mails novos -->
