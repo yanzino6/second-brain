@@ -23,6 +23,7 @@ Responsável: [[USER|Yan Simmer]]
 - Aula não identificada — Arquivo/apresentação ("segundo arquivo") sobre efeitos de novas tecnologias na sociedade, compartilhado em 2026-11-16 — estudo — pendente
 - Aula não identificada — Vídeo "dever de casa", compartilhado em 2026-11-18 — estudo — pendente
 - Aula não identificada — Vídeos pré-aula sobre Steve Eisman (The Big Short), compartilhados em 2026-11-20 — estudo — pendente
+- Aula não identificada — TP2 — execução — pendente
 
 > [!question] Em aberto: o e-mail não identifica a qual aula (número, data ou unidade) esse material se refere — apenas que é conteúdo "essencial para a disciplina".
 
@@ -51,6 +52,7 @@ Responsável: [[USER|Yan Simmer]]
 - [ ] Aula não identificada — Entregar o TP1. **Prazo informado: 5 de out. (2026-10-05) — já vencido na data desta coleta (2026-10-06).** Nem o e-mail de criação da atividade (postado em 2026-08-31 23:12 BRT) nem o lembrete de prazo (postado em 2026-10-05, poucos minutos após a meia-noite BRT) trazem a descrição do trabalho — apenas o título "TP1 - Descrição".
 - [ ] Aula não identificada — Trabalho de pesquisa "Observatório de Egressos": escolher e anotar, na planilha ObservatorioEgressos_EscolhaTurmas (https://docs.google.com/spreadsheets/d/1jZhX8TfxtC87IrZFkNUO8MVaLKKA4xfJesF_IBcBO-4/edit), uma turma "livre" para pesquisar onde estão os alunos, com os nomes dos componentes do grupo. **Resolve a lacuna, em aberto desde 2026-09-15, sobre a lista de escolha de turma de avaliação de ingressantes prometida por Saulo Bortolon.**
 - [ ] Aula não identificada — Trabalho de pesquisa "Observatório de Egressos": usar a planilha com os dados dos alunos do CT desde 2005 (compartilhada em 2026-11-06) para a pesquisa; ao gerar o PDF do Lattes ou do LinkedIn de cada aluno pesquisado, anotar o link do PDF e publicá-lo numa pasta pública (com permissões ajustadas).
+- [ ] Aula não identificada — Entregar o TP2. **Prazo informado: 30 de nov. (2026-11-30) — hoje, na data desta coleta.** Nem o e-mail de criação da atividade (postado em 2026-08-31 23:15 BRT, mesma noite em que o TP1 foi criado) nem o lembrete de prazo (postado em 2026-11-29 23:59 BRT) trazem a descrição do trabalho — apenas o título "TP2 - Descrição", mesmo padrão já visto com o TP1. Postado por Camila Zacche de Aguiar (mesma pessoa que postou o TP1; identidade/função na disciplina ainda não confirmada — ver lacuna já registrada para o TP1).
 - [ ] Aula não identificada — Trabalho de pesquisa "Observatório de Egressos": preencher, para cada aluno pesquisado, o questionário do Google Forms (https://forms.gle/zRbUSE7gom8kshn39) — instrução nova de 2026-11-27, usada também pelo pessoal do Laboratório de Egressos para consolidar as estatísticas no final.
 - [ ] Aula não identificada — Trabalho de pesquisa "Observatório de Egressos": na planilha "IngressantesPorCurso_2005_2026_CT_Publico" (https://docs.google.com/spreadsheets/d/15qymIkIMW4Py9AqzKormoQTXHs1st5G9F-I575w8mSU/edit), colocar nas colunas M e N o link do PDF salvo no Google Drive UFES do currículo Lattes e/ou do LinkedIn do aluno pesquisado (quando encontrado), e na coluna O o link de outro arquivo considerado interessante. **Deixar os arquivos com permissão de visualização para saulo.bortolon@ufes.br.** Instrução nova de 2026-11-27, que detalha colunas específicas para o requisito de "pasta pública com os PDFs" já registrado em 2026-11-06 — não está confirmado se é a mesma planilha de dados dos alunos do CT desde 2005 mencionada naquele e-mail, ou uma planilha diferente (ver lacuna em Prazos e lacunas).
 
@@ -85,6 +87,9 @@ Responsável: [[USER|Yan Simmer]]
 ## Prazos e lacunas
 
 - TP1 — prazo informado: 2026-10-05. **Vencido** na data desta coleta (2026-10-06); sem confirmação de entrega. Nenhuma nota, feedback ou nova instrução sobre o TP1 chegou até 2026-11-13.
+- **TP2 — prazo informado: 2026-11-30 (hoje, na data desta coleta).** Atividade criada em 2026-08-31 (mesma noite do TP1), sem nenhum e-mail intermediário entre a criação e o lembrete de hoje — por isso não apareceu em nenhuma coleta anterior desta rotina.
+
+> [!question] Em aberto (2026-11-30): o conteúdo do TP2 não está no corpo de nenhum e-mail recebido (nem na criação da atividade em 2026-08-31, nem no lembrete de prazo de hoje); é preciso abrir a atividade diretamente no Google Sala de Aula para saber o que deve ser entregue — o prazo informado é hoje.
 
 > [!question] Em aberto (resolvida em 2026-10-19, registrada aqui para histórico): Saulo Bortolon prometeu enviar, em 2026-09-14, as listas para escolha de turma de avaliação de ingressantes "amanhã" (2026-09-15); a lista chegou com mais de um mês de atraso, em 2026-10-19, como a planilha ObservatorioEgressos_EscolhaTurmas do trabalho de pesquisa "Observatório de Egressos" (ver Tarefas > Execução).
 
@@ -367,3 +372,11 @@ Um e-mail novo de Saulo Bortolon nas últimas 24h (postado em 2026-11-27 16:52 B
 Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) nas últimas 24h. O TP1 (prazo 2026-10-05) segue vencido há 55 dias, sem confirmação de entrega, nota ou feedback.
 
 <!-- fonte: Gmail educacional, verificação em 2026-11-29, sem e-mails novos -->
+
+## Atualização (2026-11-30) — URGENTE: TP2 com prazo hoje
+
+Um e-mail novo nas últimas 24h, do Google Sala de Aula (INF16159_ComputaçãoSociedade_2026_2): lembrete automático (postado em 2026-11-29 23:59 BRT) de que o prazo de entrega do "TP2 - Descrição" é "amanhã" — ou seja, hoje, 2026-11-30. A atividade original ("Nova atividade: TP2 - Descrição") foi postada por Camila Zacche de Aguiar em 2026-08-31 23:15 BRT — mesma noite em que o TP1 foi criado —, mas nenhum e-mail chegou entre a criação e o lembrete de hoje; por isso o TP2 nunca apareceu em nenhuma coleta anterior desta rotina, apesar de estar ativo desde o início do semestre. Nem o e-mail de criação nem o de lembrete trazem a descrição do trabalho, apenas o título — mesmo padrão já visto com o TP1 (vencido desde 2026-10-05, sem confirmação de entrega até hoje). Classificado como lista/laboratório com prazo explícito; adicionado a Tarefas > Execução, Prazos e lacunas, e ao Mapa de aulas como "Aula não identificada".
+
+> [!question] Em aberto (2026-11-30): o conteúdo do TP2 não está em nenhum e-mail recebido; é preciso abrir a atividade diretamente no Google Sala de Aula para saber o que deve ser entregue — o prazo é hoje, sem horário-limite informado nos e-mails.
+
+<!-- fonte: Gmail educacional, e-mails do Google Sala de Aula ("A data de entrega é amanhã: \"TP2 - Descrição\"", postado 2026-11-29 23:59 BRT; "Nova atividade: \"TP2 - Descrição\"", postado 2026-08-31 23:15 BRT, por Camila Zacche de Aguiar), coletados em 2026-11-30 -->
