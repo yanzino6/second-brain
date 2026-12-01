@@ -34,8 +34,11 @@ Responsável: [[USER|Yan Simmer]]
 - Aula 24 — Sistemas de Arquivos — estudo + execução — pendente
 - Aula não identificada — Trabalho Prático (TP), 1ª Etapa — execução — pendente
 - Aula 25 — Extra - Virtualização e Docker — estudo — pendente
-- Aula 26 — Lab5 - Sistema de Arquivos Unix e Docker — estudo — pendente
+- Aula 26 — Lab5 - Sistema de Arquivos Unix e Docker — estudo + execução — pendente
 - Aula 27 — Lab Extra - Docker — estudo — pendente
+- Aula 28 — Revisão P3 — estudo — pendente
+
+> [!question] Em aberto (2026-12-01): chegou a "Nova atividade: Entrega Lab 6 - Sistema de Arquivos Unix" (prazo 3 de dez., 2026-12-03), com tema igual ao material já registrado na Aula 26 ("Lab5 - Sistema de Arquivos Unix e Docker"), mas numerada como "Lab 6", não "Lab5" — mesmo padrão de descompasso entre número de laboratório e aula já visto em [[TBO 2026-2]]. Associada à Aula 26 por tema, não por número; não é possível confirmar se é erro de numeração do professor ou se há um "Lab5" distinto ainda não publicado.
 
 > [!question] Em aberto (2026-11-27): a Aula 26 traz "Lab5" no próprio nome, mas o e-mail é "Novo material" (não "Nova atividade") e não trouxe instruções de execução, entrega ou prazo — por isso ficou classificada como estudo, não como execução, até que chegue (se chegar) uma atividade separada com instruções de entrega. Além disso, "Lab5" no título da Aula 26 coincide em número com o "Laboratório 5 - Memória Compartilhada" já registrado na Aula 23.2, mas são temas diferentes (Sistema de Arquivos Unix e Docker vs. Memória Compartilhada) — não é possível confirmar se há erro de numeração do professor ou se são apenas rótulos reaproveitados.
 
@@ -81,6 +84,7 @@ Responsável: [[USER|Yan Simmer]]
 - [ ] Aula 25 — Estudar a aula extra sobre Virtualização e Docker. O e-mail trouxe apenas o título, sem conteúdo detalhado.
 - [ ] Aula 26 — Estudar o material "Lab5 - Sistema de Arquivos Unix e Docker". O e-mail trouxe apenas o título, sem conteúdo detalhado nem instruções de execução.
 - [ ] Aula 27 — Estudar a aula extra "Lab Extra - Docker": prática de Docker. O e-mail trouxe apenas a descrição "Prática de Docker.", sem conteúdo detalhado.
+- [ ] Aula 28 — Estudar a Revisão P3. O e-mail trouxe apenas o título, sem detalhar o conteúdo nem a data da prova.
 
 ### Execução
 
@@ -102,6 +106,7 @@ Responsável: [[USER|Yan Simmer]]
 - [ ] Aula 23.2 — Executar o Laboratório 5 - Memória Compartilhada e entregar seguindo o mesmo padrão de nome/cabeçalho dos laboratórios anteriores (nome_separado_por_underline-matricula.PDF). **Prazo: 2026-10-29.**
 - [ ] Aula 24 — Resolver os "Exercícios - Sistemas de Arquivos". O e-mail trouxe apenas o título, sem conteúdo detalhado nem prazo.
 - [ ] Aula não identificada — Trabalho Prático (TP), 1ª Etapa: entregar link do repositório GitHub (adicionar o usuário do professor, `luisouza`, como colaborador) ou `.tar.gz` com fontes e arquivos de descrição do TP; em entregas por GitHub, será considerado o momento do último commit. **Prazo: 2026-12-04, até as 07h59.** Especificação v1 publicada em 2026-10-24, com aviso de que "alterações ainda podem ser realizadas na especificação" — conferir se a versão final mudou antes de entregar.
+- [ ] Aula 26 — Entregar o Lab 6 - Sistema de Arquivos Unix, no formato nome_separado_por_underline-matricula.PDF (exemplo do e-mail: `luis_souza-111222333.pdf`). **Prazo: 3 de dez. (2026-12-03).**
 
 ## Prazos e lacunas
 
@@ -128,6 +133,10 @@ Responsável: [[USER|Yan Simmer]]
 > [!question] Em aberto (2026-11-13): o e-mail "Grupos dos Trabalhos" (postado 2026-10-22) não traz a lista de duplas em texto plano, nem confirma se o Yan já está em uma dupla para o Trabalho Prático — é preciso abrir a postagem no Google Sala de Aula.
 
 > [!question] Em aberto (2026-11-27): a especificação do Trabalho Prático mudou novamente em 2026-11-26 (remoção do `carga_análise.txt`, análise simplificada), além da correção de prazo já registrada em 2026-10-27. O e-mail não detalha o que exatamente muda na entrega nem se afeta as instruções já registradas acima em Tarefas > Execução — é preciso abrir a especificação atualizada no Google Sala de Aula antes de entregar (prazo continua 2026-12-04, 07h59).
+
+- Lab 6 - Sistema de Arquivos Unix (Aula 26) — 2026-12-03.
+
+> [!question] Em aberto (2026-12-01): o e-mail da Revisão P3 (Aula 28) não traz a data da prova P3, nem qualquer e-mail anterior desta disciplina menciona essa data.
 
 ## Progresso confirmado (2026-09-09)
 
@@ -490,3 +499,9 @@ Um e-mail novo de Luis Antonio de Souza Junior nas últimas 24h: aviso no Google
 Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2. O Trabalho Prático (1ª Etapa) segue com prazo em 04/12/2026 às 07h59 — faltam 5 dias; conferir a especificação atualizada em 2026-11-26 antes de entregar.
 
 <!-- fonte: Gmail educacional, verificação em 2026-11-29, sem e-mails novos -->
+
+## Atualização (2026-12-01)
+
+Dois e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, ambos postados em 2026-11-30: (1) 08:37 BRT — "Nova atividade: Entrega Lab 6 - Sistema de Arquivos Unix", entregável em PDF no formato nome_separado_por_underline-matricula, **prazo em 3 de dez. (2026-12-03)**; (2) 12:28 BRT — novo material "Aula 28 - Revisão P3", apenas o título, sem conteúdo detalhado nem data de prova. Classificados como lista/laboratório (com prazo) e material de estudo, respectivamente; o primeiro adicionado a Tarefas > Execução e a Prazos e lacunas, associado por tema à Aula 26 (mesmo tema "Sistema de Arquivos Unix" já registrado ali, apesar da numeração "Lab 6" não coincidir com "Lab5" — lacuna nova registrada no Mapa de aulas); o segundo adicionado a Tarefas > Estudo e ao Mapa de aulas como Aula 28. O Trabalho Prático (1ª Etapa) segue com prazo em 04/12/2026 às 07h59 — faltam 3 dias. Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2.
+
+<!-- fonte: Gmail educacional, e-mails de Luis Antonio de Souza Junior no Google Sala de Aula ("Nova atividade: \"Entrega Lab 6 - Sistema de Arquivos Unix\""; "Novo material: \"Aula 28 - Revisão P3\""), postados em 2026-11-30 entre 08:37 e 12:28 BRT (11:38–15:29 UTC), coletados em 2026-12-01 -->

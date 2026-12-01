@@ -27,6 +27,7 @@ Responsável: [[USER|Yan Simmer]]
 - Aula — Planaridade — estudo — pendente
 - Aula — Coloração e conjunto independente de vértices — estudo — pendente
 - Aula não identificada — lista de exercícios nova publicada em 2026-11-25 — execução — pendente
+- Aula — Matching e Cobertura — estudo — pendente
 
 > [!question] Em aberto: o professor não numera as aulas nos e-mails do Google Sala de Aula consultados; a ordem acima segue a ordem de publicação dos tópicos, não uma numeração oficial da disciplina.
 
@@ -49,6 +50,7 @@ Responsável: [[USER|Yan Simmer]]
 - [ ] Aula não identificada — Estudar Cortes e grafos k-conexos. O e-mail (postado em 2026-11-09 12:10 BRT) trouxe apenas o título, sem conteúdo detalhado.
 - [ ] Aula — Planaridade — estudar o material novo publicado no Google Sala de Aula. O e-mail (postado em 2026-11-23 11:54 BRT) trouxe apenas o título, sem conteúdo detalhado.
 - [ ] Aula — Coloração e conjunto independente de vértices — estudar o material novo publicado no Google Sala de Aula. O e-mail (postado em 2026-11-25 11:22 BRT) trouxe apenas o título, sem conteúdo detalhado.
+- [ ] Aula — Matching e Cobertura — estudar o material novo publicado no Google Sala de Aula. O e-mail (postado em 2026-11-30 12:09 BRT) trouxe apenas o título, sem conteúdo detalhado.
 
 ### Execução
 
@@ -388,4 +390,10 @@ Nenhum e-mail novo de Maria Claudia Silva Boeres nas últimas 24h. Segue sem che
 Nenhum e-mail novo de Maria Claudia Silva Boeres nas últimas 24h. Segue sem chegar qualquer e-mail com nota/feedback da 2ª prova (realizada em 18/11/2026) e sem chegar a 2ª lista de exercícios prometida para 11/11/2026 (ambas as lacunas seguem em aberto).
 
 <!-- fonte: Gmail educacional, verificação em 2026-11-29, sem e-mails novos -->
+
+## Atualização (2026-12-01)
+
+Um e-mail novo de Maria Claudia Silva Boeres nas últimas 24h: novo material "Matching e Cobertura" no Google Sala de Aula (postado em 2026-11-30 12:09 BRT). O e-mail traz apenas o título, sem conteúdo detalhado. Classificado como material de estudo; adicionado a Tarefas > Estudo e ao Mapa de aulas como "Aula — Matching e Cobertura", seguindo a mesma convenção já usada nesta nota (professora não numera as aulas por e-mail). Segue sem chegar qualquer e-mail com nota/feedback da 2ª prova (realizada em 18/11/2026) e sem chegar a 2ª lista de exercícios prometida para 11/11/2026 (ambas as lacunas seguem em aberto).
+
+<!-- fonte: Gmail educacional, e-mail de Maria Claudia Silva Boeres no Google Sala de Aula ("Novo material: \"Matching e Cobertura\""), postado em 2026-11-30 12:09 BRT (15:09 UTC), coletado em 2026-12-01 -->
 

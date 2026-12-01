@@ -380,3 +380,9 @@ Um e-mail novo nas últimas 24h, do Google Sala de Aula (INF16159_ComputaçãoSo
 > [!question] Em aberto (2026-11-30): o conteúdo do TP2 não está em nenhum e-mail recebido; é preciso abrir a atividade diretamente no Google Sala de Aula para saber o que deve ser entregue — o prazo é hoje, sem horário-limite informado nos e-mails.
 
 <!-- fonte: Gmail educacional, e-mails do Google Sala de Aula ("A data de entrega é amanhã: \"TP2 - Descrição\"", postado 2026-11-29 23:59 BRT; "Nova atividade: \"TP2 - Descrição\"", postado 2026-08-31 23:15 BRT, por Camila Zacche de Aguiar), coletados em 2026-11-30 -->
+
+## Verificação (2026-12-01)
+
+Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) nas últimas 24h. O prazo do TP2, informado como 2026-11-30 (ontem), já passou, sem confirmação de entrega, nota ou feedback; o TP1 (prazo 2026-10-05) segue vencido há 57 dias, também sem confirmação.
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-01, sem e-mails novos -->
