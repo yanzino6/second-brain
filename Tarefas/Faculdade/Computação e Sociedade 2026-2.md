@@ -386,3 +386,9 @@ Um e-mail novo nas últimas 24h, do Google Sala de Aula (INF16159_ComputaçãoSo
 Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) nas últimas 24h. O prazo do TP2, informado como 2026-11-30 (ontem), já passou, sem confirmação de entrega, nota ou feedback; o TP1 (prazo 2026-10-05) segue vencido há 57 dias, também sem confirmação.
 
 <!-- fonte: Gmail educacional, verificação em 2026-12-01, sem e-mails novos -->
+
+## Verificação (2026-12-02)
+
+Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) nas últimas 24h. O prazo do TP2, informado como 2026-11-30, já passou há 2 dias, sem confirmação de entrega, nota ou feedback; o TP1 (prazo 2026-10-05) segue vencido há 58 dias, também sem confirmação.
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-02, sem e-mails novos -->

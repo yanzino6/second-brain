@@ -505,3 +505,9 @@ Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. Continua se
 Dois e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, ambos postados em 2026-11-30: (1) 08:37 BRT — "Nova atividade: Entrega Lab 6 - Sistema de Arquivos Unix", entregável em PDF no formato nome_separado_por_underline-matricula, **prazo em 3 de dez. (2026-12-03)**; (2) 12:28 BRT — novo material "Aula 28 - Revisão P3", apenas o título, sem conteúdo detalhado nem data de prova. Classificados como lista/laboratório (com prazo) e material de estudo, respectivamente; o primeiro adicionado a Tarefas > Execução e a Prazos e lacunas, associado por tema à Aula 26 (mesmo tema "Sistema de Arquivos Unix" já registrado ali, apesar da numeração "Lab 6" não coincidir com "Lab5" — lacuna nova registrada no Mapa de aulas); o segundo adicionado a Tarefas > Estudo e ao Mapa de aulas como Aula 28. O Trabalho Prático (1ª Etapa) segue com prazo em 04/12/2026 às 07h59 — faltam 3 dias. Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2.
 
 <!-- fonte: Gmail educacional, e-mails de Luis Antonio de Souza Junior no Google Sala de Aula ("Nova atividade: \"Entrega Lab 6 - Sistema de Arquivos Unix\""; "Novo material: \"Aula 28 - Revisão P3\""), postados em 2026-11-30 entre 08:37 e 12:28 BRT (11:38–15:29 UTC), coletados em 2026-12-01 -->
+
+## Verificação (2026-12-02)
+
+Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. O Trabalho Prático (1ª Etapa) tem prazo em 04/12/2026 às 07h59 — faltam 2 dias. O Lab 6 - Sistema de Arquivos Unix tem prazo em 03/12/2026 — falta 1 dia. Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2; nenhum e-mail com data da P3 (Aula 28 - Revisão P3) chegou até esta coleta.
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-02, sem e-mails novos -->

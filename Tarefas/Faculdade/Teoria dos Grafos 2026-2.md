@@ -397,3 +397,9 @@ Um e-mail novo de Maria Claudia Silva Boeres nas últimas 24h: novo material "Ma
 
 <!-- fonte: Gmail educacional, e-mail de Maria Claudia Silva Boeres no Google Sala de Aula ("Novo material: \"Matching e Cobertura\""), postado em 2026-11-30 12:09 BRT (15:09 UTC), coletado em 2026-12-01 -->
 
+## Verificação (2026-12-02)
+
+Nenhum e-mail novo de Maria Claudia Silva Boeres nas últimas 24h. Segue sem chegar qualquer e-mail com nota/feedback da 2ª prova (realizada em 18/11/2026) e sem chegar a 2ª lista de exercícios prometida para 11/11/2026 (ambas as lacunas seguem em aberto).
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-02, sem e-mails novos -->
+
