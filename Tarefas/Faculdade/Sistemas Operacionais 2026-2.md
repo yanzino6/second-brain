@@ -107,6 +107,7 @@ Responsável: [[USER|Yan Simmer]]
 - [ ] Aula 24 — Resolver os "Exercícios - Sistemas de Arquivos". O e-mail trouxe apenas o título, sem conteúdo detalhado nem prazo.
 - [ ] Aula não identificada — Trabalho Prático (TP), 1ª Etapa: entregar link do repositório GitHub (adicionar o usuário do professor, `luisouza`, como colaborador) ou `.tar.gz` com fontes e arquivos de descrição do TP; em entregas por GitHub, será considerado o momento do último commit. **Prazo: 2026-12-04, até as 07h59.** Especificação v1 publicada em 2026-10-24, com aviso de que "alterações ainda podem ser realizadas na especificação" — conferir se a versão final mudou antes de entregar.
 - [ ] Aula 26 — Entregar o Lab 6 - Sistema de Arquivos Unix, no formato nome_separado_por_underline-matricula.PDF (exemplo do e-mail: `luis_souza-111222333.pdf`). **Prazo: 3 de dez. (2026-12-03).**
+- [ ] Aula não identificada — Trabalho Prático (TP), 1ª Etapa: usar os dois casos de teste ocultos disponibilizados por Luis Antonio de Souza Junior em 2026-12-02 (14:55 BRT), a pedido da turma — avaliam o comportamento multiprocessador com filas POR_CPU, com entradas e respectivas saídas esperadas. Útil para validar a entrega antes do prazo de 2026-12-04, 07h59 (ver item já registrado acima e Tarefas > Avisos).
 
 ## Prazos e lacunas
 
@@ -193,6 +194,8 @@ Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h.
 - 2026-11-11 (postado 10:53 BRT): Luis Antonio de Souza Junior confirmou que a P2 ficará para a semana seguinte, dia 19/11 (quinta-feira) — "não haverão mais alterações nesta data". Substitui a data de 16/11 anunciada no dia anterior. O professor mencionou que o cronograma já passou por "127 alterações" nas aulas e provas no semestre. **Prova com data próxima na data desta coleta (2026-11-13).**
 - 2026-11-26 (postado 16:15 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que foram propostas alterações na Especificação do Trabalho Prático (TP) — removeu o arquivo `carga_análise.txt` e simplificou a análise. Pediu para os alunos verificarem. **Nova revisão da especificação, além da já registrada em 2026-10-27 (correção de prazo); ver lacuna em Prazos e lacunas.**
 - 2026-11-27 (postado 10:23 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que as notas da P2 já estão disponíveis na planilha de notas e faltas. **Resolve, quanto à disponibilidade, a lacuna sobre nota/feedback da P2 (realizada em 19/11/2026), em aberto desde 2026-11-22** — mas o e-mail não traz o valor da nota do Yan nem link direto da planilha, apenas informa que ela foi atualizada (mesmo padrão já visto com a nota da P1 em 2026-09-19).
+- 2026-12-02 (postado 14:55 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que disponibilizou, a pedido da turma, dois casos de teste ocultos do Trabalho Prático (TP), avaliando o comportamento multiprocessador com filas POR_CPU, com as respectivas entradas e saídas. Ver Tarefas > Execução (item novo associado ao TP, 1ª Etapa).
+- 2026-12-02 (postado 18:04 BRT): lembrete automático do Google Sala de Aula de que o prazo de entrega do Lab 6 - Sistema de Arquivos Unix (Aula 26) é amanhã, 3 de dez. (2026-12-03); já registrado em Execução e Prazos e lacunas, sem informação nova.
 
 ## Atualização (2026-09-11)
 
@@ -511,3 +514,9 @@ Dois e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, ambos posta
 Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. O Trabalho Prático (1ª Etapa) tem prazo em 04/12/2026 às 07h59 — faltam 2 dias. O Lab 6 - Sistema de Arquivos Unix tem prazo em 03/12/2026 — falta 1 dia. Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2; nenhum e-mail com data da P3 (Aula 28 - Revisão P3) chegou até esta coleta.
 
 <!-- fonte: Gmail educacional, verificação em 2026-12-02, sem e-mails novos -->
+
+## Atualização (2026-12-03) — URGENTE: dois prazos nas próximas 24h
+
+Dois e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, ambos postados em 2026-12-02: (1) 14:55 BRT — aviso de que disponibilizou, a pedido da turma, dois casos de teste ocultos do Trabalho Prático (TP), 1ª Etapa, avaliando o comportamento multiprocessador com filas POR_CPU, com entradas e saídas; (2) 18:04 BRT — lembrete automático do Google Sala de Aula de que o prazo do Lab 6 - Sistema de Arquivos Unix (Aula 26) é amanhã, 3 de dez. (hoje, na data desta coleta). Classificados como aviso (o primeiro com impacto direto na execução do TP, já em aberto); adicionados a Tarefas > Execução (novo item associado ao TP) e Tarefas > Avisos. **Dois prazos muito próximos: o Lab 6 vence hoje (03/12/2026) e o TP, 1ª Etapa, vence amanhã (04/12/2026, até as 07h59).** Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2; nenhum e-mail com data da P3 (Aula 28 - Revisão P3) chegou até esta coleta.
+
+<!-- fonte: Gmail educacional, e-mails de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Boa tarde pessoal! A pedidos,…\""; "A data de entrega é amanhã: \"Entrega Lab 6 - Sistema de Arquivos Unix\""), postados em 2026-12-02 entre 14:55 e 18:04 BRT (17:56–21:04 UTC), coletados em 2026-12-03 -->
