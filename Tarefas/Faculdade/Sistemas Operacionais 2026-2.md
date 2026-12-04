@@ -138,6 +138,10 @@ Responsável: [[USER|Yan Simmer]]
 - Lab 6 - Sistema de Arquivos Unix (Aula 26) — 2026-12-03.
 
 > [!question] Em aberto (2026-12-01): o e-mail da Revisão P3 (Aula 28) não traz a data da prova P3, nem qualquer e-mail anterior desta disciplina menciona essa data.
+>
+> **Resolvida em 2026-12-04:** a P3 ocorreu em 2026-12-03, confirmado pelo aviso sobre a pesquisa de arborização ("na prova de hoje") e pelo aviso, no mesmo dia à noite, de que as notas da P3 já estão disponíveis na planilha de notas e faltas. O valor da nota do Yan não veio no e-mail — nova lacuna, mesmo padrão já visto com P1 e P2.
+
+> [!question] Em aberto (2026-12-04): nenhum e-mail até esta coleta traz o valor da nota do Yan na P3 (realizada em 2026-12-03), nem link direto da planilha de notas — apenas a confirmação de que ela foi atualizada.
 
 ## Progresso confirmado (2026-09-09)
 
@@ -196,6 +200,9 @@ Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h.
 - 2026-11-27 (postado 10:23 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que as notas da P2 já estão disponíveis na planilha de notas e faltas. **Resolve, quanto à disponibilidade, a lacuna sobre nota/feedback da P2 (realizada em 19/11/2026), em aberto desde 2026-11-22** — mas o e-mail não traz o valor da nota do Yan nem link direto da planilha, apenas informa que ela foi atualizada (mesmo padrão já visto com a nota da P1 em 2026-09-19).
 - 2026-12-02 (postado 14:55 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que disponibilizou, a pedido da turma, dois casos de teste ocultos do Trabalho Prático (TP), avaliando o comportamento multiprocessador com filas POR_CPU, com as respectivas entradas e saídas. Ver Tarefas > Execução (item novo associado ao TP, 1ª Etapa).
 - 2026-12-02 (postado 18:04 BRT): lembrete automático do Google Sala de Aula de que o prazo de entrega do Lab 6 - Sistema de Arquivos Unix (Aula 26) é amanhã, 3 de dez. (2026-12-03); já registrado em Execução e Prazos e lacunas, sem informação nova.
+- 2026-12-03 (postado 10:18 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que a professora Gilmara (Engenharia Ambiental) está conduzindo a pesquisa "Arborização: Análise de Risco e Percepção Social no Campus da UFES" e pediu a colaboração de todos no preenchimento do formulário (https://docs.google.com/forms/d/e/1FAIpQLScH-L1UVJIHqhBMEXri87XqQxCE2Zb-SBQ7vQncbuYJiKZFqw/viewform); ela estaria na saída da sala "na prova de hoje" para reforçar o pedido — confirma que a P3 (Aula 28 - Revisão P3) ocorreu em 2026-12-03. Ação opcional (pesquisa externa), não é tarefa de estudo/entrega da disciplina.
+- 2026-12-03 (postado 20:47 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que as notas da P3 já estão disponíveis na planilha de notas e faltas. **Resolve a lacuna sobre a data da P3, em aberto desde 2026-12-01** — a prova ocorreu em 2026-12-03 — mas o e-mail não traz o valor da nota do Yan nem link direto da planilha, apenas confirma que foi atualizada (mesmo padrão já visto com as notas da P1 e da P2).
+- 2026-12-03 (postado 17:03 BRT): lembrete automático do Google Sala de Aula de que o prazo de entrega do Trabalho Prático, 1ª Etapa, é amanhã — ou seja, **hoje, 2026-12-04, até as 07h59** (ver Prazos e lacunas); já registrado, sem informação nova além de reforçar a proximidade do prazo.
 
 ## Atualização (2026-09-11)
 
@@ -520,3 +527,13 @@ Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. O Trabalho 
 Dois e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, ambos postados em 2026-12-02: (1) 14:55 BRT — aviso de que disponibilizou, a pedido da turma, dois casos de teste ocultos do Trabalho Prático (TP), 1ª Etapa, avaliando o comportamento multiprocessador com filas POR_CPU, com entradas e saídas; (2) 18:04 BRT — lembrete automático do Google Sala de Aula de que o prazo do Lab 6 - Sistema de Arquivos Unix (Aula 26) é amanhã, 3 de dez. (hoje, na data desta coleta). Classificados como aviso (o primeiro com impacto direto na execução do TP, já em aberto); adicionados a Tarefas > Execução (novo item associado ao TP) e Tarefas > Avisos. **Dois prazos muito próximos: o Lab 6 vence hoje (03/12/2026) e o TP, 1ª Etapa, vence amanhã (04/12/2026, até as 07h59).** Continua sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2; nenhum e-mail com data da P3 (Aula 28 - Revisão P3) chegou até esta coleta.
 
 <!-- fonte: Gmail educacional, e-mails de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Boa tarde pessoal! A pedidos,…\""; "A data de entrega é amanhã: \"Entrega Lab 6 - Sistema de Arquivos Unix\""), postados em 2026-12-02 entre 14:55 e 18:04 BRT (17:56–21:04 UTC), coletados em 2026-12-03 -->
+
+## Atualização (2026-12-04) — prazo do Trabalho Prático, 1ª Etapa, hoje às 07h59
+
+Três e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, todos postados em 2026-12-03: (1) 10:18 BRT — aviso divulgando a pesquisa "Arborização: Análise de Risco e Percepção Social no Campus da UFES", da professora Gilmara (Engenharia Ambiental), pedindo colaboração no preenchimento de um formulário; o texto confirma que a P3 (Aula 28 - Revisão P3) ocorreu nesse mesmo dia ("na prova de hoje"); (2) 20:47 BRT — aviso de que as notas da P3 já estão disponíveis na planilha de notas e faltas, resolvendo a lacuna sobre a data da P3, em aberto desde 2026-12-01; (3) 17:03 BRT — lembrete automático do Google Sala de Aula de que o prazo do Trabalho Prático, 1ª Etapa, é amanhã — ou seja, hoje, 2026-12-04, até as 07h59. Os três classificados como aviso (nenhum traz material de estudo ou execução nova); adicionados a Tarefas > Avisos. Nenhum e-mail novo de Maria Claudia Silva Boeres, Eduardo Zambon, Saulo Bortolon ou Rosane Santos Caruso de Oliveira no período.
+
+**Atenção:** o prazo do Trabalho Prático, 1ª Etapa, era hoje (2026-12-04) às 07h59 — como esta rotina roda às 23:59, o prazo já passou até a coleta; nenhum e-mail confirma se o Yan entregou a tempo. O valor da nota da P3 (realizada em 2026-12-03) também não veio no e-mail — nova lacuna, mesmo padrão já visto com P1 e P2.
+
+> [!question] Em aberto (2026-12-04): nenhuma confirmação, nesta rotina, de que o Trabalho Prático (1ª Etapa) foi entregue antes do prazo de hoje, 07h59.
+
+<!-- fonte: Gmail educacional, e-mails de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Bom dia pessoal! Venho trazer uma…\""; "Novo comunicado: \"Boa noite pessoal! As notas da P3 já…\""; "A data de entrega é amanhã: \"Entrega Trabalho Prático - 1a Etapa\""), postados em 2026-12-03 entre 10:18 e 23:47 UTC/BRT, coletados em 2026-12-04 -->
