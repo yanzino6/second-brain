@@ -537,3 +537,9 @@ Três e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, todos post
 > [!question] Em aberto (2026-12-04): nenhuma confirmação, nesta rotina, de que o Trabalho Prático (1ª Etapa) foi entregue antes do prazo de hoje, 07h59.
 
 <!-- fonte: Gmail educacional, e-mails de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Bom dia pessoal! Venho trazer uma…\""; "Novo comunicado: \"Boa noite pessoal! As notas da P3 já…\""; "A data de entrega é amanhã: \"Entrega Trabalho Prático - 1a Etapa\""), postados em 2026-12-03 entre 10:18 e 23:47 UTC/BRT, coletados em 2026-12-04 -->
+
+## Verificação (2026-12-05)
+
+Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. Segue sem confirmação se o Trabalho Prático (1ª Etapa, prazo 04/12/2026 às 07h59) foi entregue a tempo, e sem o valor da nota da P3 (realizada em 2026-12-03) — ambas as lacunas registradas em 2026-12-04 seguem em aberto. Continua também sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2.
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-05, sem e-mails novos -->
