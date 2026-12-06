@@ -410,3 +410,9 @@ Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) n
 Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) nas últimas 24h. O prazo do TP2, informado como 2026-11-30, já passou há 5 dias, sem confirmação de entrega, nota ou feedback; o TP1 (prazo 2026-10-05) segue vencido há 61 dias, também sem confirmação.
 
 <!-- fonte: Gmail educacional, verificação em 2026-12-05, sem e-mails novos -->
+
+## Verificação (2026-12-06)
+
+Nenhum e-mail novo de Saulo Bortolon (ou da turma de Computação e Sociedade) nas últimas 24h. O prazo do TP2, informado como 2026-11-30, já passou há 6 dias, sem confirmação de entrega, nota ou feedback; o TP1 (prazo 2026-10-05) segue vencido há 62 dias, também sem confirmação.
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-06, sem e-mails novos -->

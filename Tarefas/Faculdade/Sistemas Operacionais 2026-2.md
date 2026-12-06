@@ -203,6 +203,7 @@ Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h.
 - 2026-12-03 (postado 10:18 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que a professora Gilmara (Engenharia Ambiental) está conduzindo a pesquisa "Arborização: Análise de Risco e Percepção Social no Campus da UFES" e pediu a colaboração de todos no preenchimento do formulário (https://docs.google.com/forms/d/e/1FAIpQLScH-L1UVJIHqhBMEXri87XqQxCE2Zb-SBQ7vQncbuYJiKZFqw/viewform); ela estaria na saída da sala "na prova de hoje" para reforçar o pedido — confirma que a P3 (Aula 28 - Revisão P3) ocorreu em 2026-12-03. Ação opcional (pesquisa externa), não é tarefa de estudo/entrega da disciplina.
 - 2026-12-03 (postado 20:47 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que as notas da P3 já estão disponíveis na planilha de notas e faltas. **Resolve a lacuna sobre a data da P3, em aberto desde 2026-12-01** — a prova ocorreu em 2026-12-03 — mas o e-mail não traz o valor da nota do Yan nem link direto da planilha, apenas confirma que foi atualizada (mesmo padrão já visto com as notas da P1 e da P2).
 - 2026-12-03 (postado 17:03 BRT): lembrete automático do Google Sala de Aula de que o prazo de entrega do Trabalho Prático, 1ª Etapa, é amanhã — ou seja, **hoje, 2026-12-04, até as 07h59** (ver Prazos e lacunas); já registrado, sem informação nova além de reforçar a proximidade do prazo.
+- 2026-12-05 (postado 10:17 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que as notas da 1ª etapa do Trabalho Prático já estão disponíveis na planilha de notas e faltas. O fato de haver nota é indício forte de que a entrega foi recebida, mas o e-mail não confirma isso explicitamente nem traz o valor da nota do Yan — mesmo padrão já visto com P1, P2 e P3.
 
 ## Atualização (2026-09-11)
 
@@ -543,3 +544,11 @@ Três e-mails novos de Luis Antonio de Souza Junior nas últimas 24h, todos post
 Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. Segue sem confirmação se o Trabalho Prático (1ª Etapa, prazo 04/12/2026 às 07h59) foi entregue a tempo, e sem o valor da nota da P3 (realizada em 2026-12-03) — ambas as lacunas registradas em 2026-12-04 seguem em aberto. Continua também sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2.
 
 <!-- fonte: Gmail educacional, verificação em 2026-12-05, sem e-mails novos -->
+
+## Atualização (2026-12-06)
+
+Um e-mail novo de Luis Antonio de Souza Junior nas últimas 24h: aviso no Google Sala de Aula (postado em 2026-12-05 10:17 BRT) informando que as notas da 1ª etapa do Trabalho Prático já estão disponíveis na planilha de notas e faltas. Classificado como aviso (sem ação de estudo/entrega); adicionado em Tarefas > Avisos. **Resolve parcialmente** a lacuna registrada em 2026-12-04 sobre a entrega do Trabalho Prático, 1ª Etapa (prazo 04/12/2026, 07h59): o fato de já haver nota lançada é indício forte de que a entrega foi recebida e corrigida, mas o e-mail não confirma isso de forma explícita, nem traz o valor da nota do Yan nem link direto da planilha — mesmo padrão já visto com as notas da P1, P2 e P3. Segue sem chegar o valor da nota da P3 (realizada em 2026-12-03) e sem resposta o e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2.
+
+> [!question] Em aberto (2026-12-06): o valor da nota do Yan na 1ª etapa do Trabalho Prático não veio no e-mail, apenas a confirmação de que a planilha foi atualizada. A entrega em si também não foi confirmada de forma explícita — apenas inferida pela existência da nota.
+
+<!-- fonte: Gmail educacional, e-mail de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Bom dia pessoal!\n\nAs notas da 1a etapa…\""), postado em 2026-12-05 10:17 BRT (13:18 UTC), coletado em 2026-12-06 -->
