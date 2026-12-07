@@ -552,3 +552,9 @@ Um e-mail novo de Luis Antonio de Souza Junior nas últimas 24h: aviso no Google
 > [!question] Em aberto (2026-12-06): o valor da nota do Yan na 1ª etapa do Trabalho Prático não veio no e-mail, apenas a confirmação de que a planilha foi atualizada. A entrega em si também não foi confirmada de forma explícita — apenas inferida pela existência da nota.
 
 <!-- fonte: Gmail educacional, e-mail de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Bom dia pessoal!\n\nAs notas da 1a etapa…\""), postado em 2026-12-05 10:17 BRT (13:18 UTC), coletado em 2026-12-06 -->
+
+## Verificação (2026-12-07)
+
+Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. Seguem em aberto: o valor da nota do Yan na 1ª etapa do Trabalho Prático (registrado em 2026-12-06), o valor da nota da P3 (realizada em 2026-12-03) e a resposta ao e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2.
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-07, sem e-mails novos -->
