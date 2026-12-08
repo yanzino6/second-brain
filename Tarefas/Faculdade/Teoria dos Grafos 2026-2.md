@@ -28,8 +28,11 @@ Responsável: [[USER|Yan Simmer]]
 - Aula — Coloração e conjunto independente de vértices — estudo — pendente
 - Aula não identificada — lista de exercícios nova publicada em 2026-11-25 — execução — pendente
 - Aula — Matching e Cobertura — estudo — pendente
+- Aula não identificada — soluções das listas de exercícios 6 e 7, publicadas em 2026-12-07 — estudo — pendente
 
 > [!question] Em aberto: o professor não numera as aulas nos e-mails do Google Sala de Aula consultados; a ordem acima segue a ordem de publicação dos tópicos, não uma numeração oficial da disciplina.
+
+> [!question] Em aberto (2026-12-08): o e-mail de 2026-12-07 nomeia explicitamente "listas 6 e 7" — primeira vez que esta nota vê numeração oficial de listas de exercícios nesta disciplina. Não é possível confirmar a correspondência entre essa numeração e as listas sem número já registradas acima (publicada em 2026-09-15; Lista 4; lista nova publicada em 2026-11-25) — pode ser que a numeração 6 e 7 continue a mesma sequência, ou não.
 
 <!-- fonte: Gmail educacional, e-mails de Maria Claudia Silva Boeres no Google Sala de Aula, mapa reconstruído em 2026-09-10 a partir do arquivo existente -->
 
@@ -51,6 +54,7 @@ Responsável: [[USER|Yan Simmer]]
 - [ ] Aula — Planaridade — estudar o material novo publicado no Google Sala de Aula. O e-mail (postado em 2026-11-23 11:54 BRT) trouxe apenas o título, sem conteúdo detalhado.
 - [ ] Aula — Coloração e conjunto independente de vértices — estudar o material novo publicado no Google Sala de Aula. O e-mail (postado em 2026-11-25 11:22 BRT) trouxe apenas o título, sem conteúdo detalhado.
 - [ ] Aula — Matching e Cobertura — estudar o material novo publicado no Google Sala de Aula. O e-mail (postado em 2026-11-30 12:09 BRT) trouxe apenas o título, sem conteúdo detalhado.
+- [ ] Aula não identificada — Revisar as soluções das listas de exercícios 6 e 7, publicadas por Maria Claudia Silva Boeres no material "Listas de exercícios" no Google Sala de Aula (postado em 2026-12-07 12:15 BRT), por conta do cancelamento das atividades daquele dia (greve de ônibus, comunicado da UFES). Atendimento online para dúvidas foi oferecido no mesmo dia, das 15h às 16h30 (já vencido na data desta coleta).
 
 ### Execução
 
@@ -68,6 +72,7 @@ Responsável: [[USER|Yan Simmer]]
 - 2026-10-20 (postado 19:15 BRT): Maria Claudia Silva Boeres avisou que cancelou a aula do dia seguinte (21/10) por causa de conjuntivite que não melhorou (atestado em anexo ao e-mail). Informou também que a UFES suspendeu as atividades acadêmicas em 26/10 e que 28/10 e 02/11 são feriados; por isso a próxima aula ficaria para 04/11, com reorganização do cronograma. Propôs mudar a data da 2ª prova para **16/11/2026** e tentar marcar uma aula extra em 04/11. Avisou que uma lista de exercícios seria disponibilizada no dia seguinte (21/10).
 - 2026-10-27 (postado 10:45 BRT): Maria Claudia Silva Boeres avisou que o feriado de 28/10 foi transferido para 30/10 (comunicado da UFES) e que a aula de 28/10 ocorreria normalmente.
 - 2026-11-10 (postado 17:21 BRT): Maria Claudia Silva Boeres avisou que a aula extra marcada para quinta, 12/11, não poderia ocorrer — coincide com a Jornada de Iniciação Científica, da qual ela precisa participar. Remarcou a aula de exercícios para segunda, 16/11 (início às 14:30h), e a **2ª prova para 18/11/2026** — data nova, que substitui a proposta anterior de 16/11 (aviso de 2026-10-20). Informou que a 2ª lista de exercícios seria entregue no dia seguinte, quarta, 11/11, quando terminaria a matéria da prova.
+- 2026-12-07 (postado 12:15 BRT): Maria Claudia Silva Boeres avisou que a UFES cancelou as atividades daquele dia por greve de ônibus; por isso postou as soluções das listas 6 e 7 (ver Tarefas > Estudo) e ofereceu atendimento online via Meet do Classroom, das 15h às 16h30 (já vencido na data desta coleta).
 
 ## Prazos
 
@@ -432,4 +437,11 @@ Nenhum e-mail novo de Maria Claudia Silva Boeres nas últimas 24h. Segue sem che
 Nenhum e-mail novo de Maria Claudia Silva Boeres nas últimas 24h. Segue sem chegar qualquer e-mail com nota/feedback da 2ª prova (realizada em 18/11/2026) e sem chegar a 2ª lista de exercícios prometida para 11/11/2026 (ambas as lacunas seguem em aberto).
 
 <!-- fonte: Gmail educacional, verificação em 2026-12-07, sem e-mails novos -->
+
+## Atualização (2026-12-08)
+
+Um e-mail de Maria Claudia Silva Boeres nas últimas 24h (postado em 2026-12-07 12:15 BRT, fora da janela já coberta pela verificação de 2026-12-07): aviso no Google Sala de Aula informando que a UFES cancelou as atividades daquele dia por greve de ônibus, por isso ela postou as respostas dos exercícios das listas 6 e 7 no material "Listas de exercícios", e ofereceu atendimento online via Meet das 15h às 16h30. Classificado como material de estudo (soluções/gabaritos) combinado com aviso (motivo do cancelamento); adicionado a Tarefas > Estudo, Tarefas > Avisos e ao Mapa de aulas. Primeira vez que esta nota vê as listas de exercícios desta disciplina numeradas oficialmente pelo professor ("listas 6 e 7") — lacuna registrada no Mapa de aulas sobre a correspondência com as listas sem número já tracked. Seguem sem chegar: nota/feedback da 2ª prova (realizada em 18/11/2026) e a 2ª lista de exercícios prometida para 11/11/2026 (ambas as lacunas seguem em aberto).
+
+<!-- fonte: Gmail educacional, e-mail de Maria Claudia Silva Boeres no Google Sala de Aula ("Novo comunicado: \"Pessoal, boa tarde!\nEm função do aviso…\""), postado em 2026-12-07 12:15 BRT (15:16 UTC), coletado em 2026-12-08 -->
+
 

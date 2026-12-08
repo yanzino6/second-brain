@@ -33,6 +33,7 @@ Responsável: [[USER|Yan Simmer]]
 - Aula 23.2 — Laboratório 5 - Memória Compartilhada — execução — pendente
 - Aula 24 — Sistemas de Arquivos — estudo + execução — pendente
 - Aula não identificada — Trabalho Prático (TP), 1ª Etapa — execução — pendente
+- Aula não identificada — Trabalho Prático (TP), 2ª Etapa — execução — pendente
 - Aula 25 — Extra - Virtualização e Docker — estudo — pendente
 - Aula 26 — Lab5 - Sistema de Arquivos Unix e Docker — estudo + execução — pendente
 - Aula 27 — Lab Extra - Docker — estudo — pendente
@@ -108,6 +109,7 @@ Responsável: [[USER|Yan Simmer]]
 - [ ] Aula não identificada — Trabalho Prático (TP), 1ª Etapa: entregar link do repositório GitHub (adicionar o usuário do professor, `luisouza`, como colaborador) ou `.tar.gz` com fontes e arquivos de descrição do TP; em entregas por GitHub, será considerado o momento do último commit. **Prazo: 2026-12-04, até as 07h59.** Especificação v1 publicada em 2026-10-24, com aviso de que "alterações ainda podem ser realizadas na especificação" — conferir se a versão final mudou antes de entregar.
 - [ ] Aula 26 — Entregar o Lab 6 - Sistema de Arquivos Unix, no formato nome_separado_por_underline-matricula.PDF (exemplo do e-mail: `luis_souza-111222333.pdf`). **Prazo: 3 de dez. (2026-12-03).**
 - [ ] Aula não identificada — Trabalho Prático (TP), 1ª Etapa: usar os dois casos de teste ocultos disponibilizados por Luis Antonio de Souza Junior em 2026-12-02 (14:55 BRT), a pedido da turma — avaliam o comportamento multiprocessador com filas POR_CPU, com entradas e respectivas saídas esperadas. Útil para validar a entrega antes do prazo de 2026-12-04, 07h59 (ver item já registrado acima e Tarefas > Avisos).
+- [ ] Aula não identificada — Trabalho Prático (TP), 2ª Etapa. **Novo prazo: quinta-feira, 10/12/2026, das 15h às 17h.** Primeira vez que esta nota vê uma "2ª Etapa" do TP (até aqui só a 1ª Etapa estava registrada). Nenhum e-mail até esta coleta descreve o que essa 2ª Etapa exige — apenas o horário, e que foi transferida do dia 07/12 para 10/12 por conta da suspensão das atividades acadêmicas vespertina/noturna pela UFES (greve de ônibus). O professor afirmou que a nova data é "sem qualquer possibilidade de alteração".
 
 ## Prazos e lacunas
 
@@ -142,6 +144,10 @@ Responsável: [[USER|Yan Simmer]]
 > **Resolvida em 2026-12-04:** a P3 ocorreu em 2026-12-03, confirmado pelo aviso sobre a pesquisa de arborização ("na prova de hoje") e pelo aviso, no mesmo dia à noite, de que as notas da P3 já estão disponíveis na planilha de notas e faltas. O valor da nota do Yan não veio no e-mail — nova lacuna, mesmo padrão já visto com P1 e P2.
 
 > [!question] Em aberto (2026-12-04): nenhum e-mail até esta coleta traz o valor da nota do Yan na P3 (realizada em 2026-12-03), nem link direto da planilha de notas — apenas a confirmação de que ela foi atualizada.
+
+- **Trabalho Prático (TP), 2ª Etapa — quinta-feira, 10/12/2026, das 15h às 17h.** Transferida do dia 07/12 por suspensão das atividades acadêmicas da UFES (greve de ônibus); segundo o professor, data "sem qualquer possibilidade de alteração".
+
+> [!question] Em aberto (2026-12-08): nenhum e-mail até esta coleta descreve o conteúdo ou formato de entrega da TP, 2ª Etapa — apenas a data e o horário (10/12/2026, 15h às 17h).
 
 ## Progresso confirmado (2026-09-09)
 
@@ -204,6 +210,8 @@ Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h.
 - 2026-12-03 (postado 20:47 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que as notas da P3 já estão disponíveis na planilha de notas e faltas. **Resolve a lacuna sobre a data da P3, em aberto desde 2026-12-01** — a prova ocorreu em 2026-12-03 — mas o e-mail não traz o valor da nota do Yan nem link direto da planilha, apenas confirma que foi atualizada (mesmo padrão já visto com as notas da P1 e da P2).
 - 2026-12-03 (postado 17:03 BRT): lembrete automático do Google Sala de Aula de que o prazo de entrega do Trabalho Prático, 1ª Etapa, é amanhã — ou seja, **hoje, 2026-12-04, até as 07h59** (ver Prazos e lacunas); já registrado, sem informação nova além de reforçar a proximidade do prazo.
 - 2026-12-05 (postado 10:17 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que as notas da 1ª etapa do Trabalho Prático já estão disponíveis na planilha de notas e faltas. O fato de haver nota é indício forte de que a entrega foi recebida, mas o e-mail não confirma isso explicitamente nem traz o valor da nota do Yan — mesmo padrão já visto com P1, P2 e P3.
+- 2026-12-07 (postado 07:23 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, que a 2ª etapa do TP estava mantida enquanto não houvesse comunicado oficial da UFES cancelando as atividades da tarde.
+- 2026-12-07 (postado 11:07 BRT): Luis Antonio de Souza Junior avisou, no Google Sala de Aula, com o comunicado oficial da UFES (https://www.ufes.br/conteudo/ufes-suspende-atividades-academicas-e-administrativas-nos-turnos-vespertino-e-noturno) suspendendo atividades acadêmicas e administrativas nos turnos vespertino e noturno (greve de ônibus); por isso, a 2ª etapa do TP foi transferida, "sem qualquer possibilidade de alteração", para quinta-feira, 10/12/2026, das 15h às 17h (ver Tarefas > Execução e Prazos e lacunas).
 
 ## Atualização (2026-09-11)
 
@@ -558,3 +566,10 @@ Um e-mail novo de Luis Antonio de Souza Junior nas últimas 24h: aviso no Google
 Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. Seguem em aberto: o valor da nota do Yan na 1ª etapa do Trabalho Prático (registrado em 2026-12-06), o valor da nota da P3 (realizada em 2026-12-03) e a resposta ao e-mail enviado pelo Yan em 2026-11-17 perguntando horários para tirar dúvidas antes da P2.
 
 <!-- fonte: Gmail educacional, verificação em 2026-12-07, sem e-mails novos -->
+
+## Atualização (2026-12-08)
+
+Dois e-mails de Luis Antonio de Souza Junior nas últimas 24h, ambos postados em 2026-12-07, fora da janela já coberta pela verificação de 2026-12-07: (1) 07:23 BRT — aviso de que a 2ª etapa do TP estava mantida até haver comunicado oficial da UFES suspendendo as atividades; (2) 11:07 BRT — aviso com o comunicado oficial (link da UFES, suspensão vespertina/noturna por greve de ônibus) e a transferência da 2ª etapa do TP para quinta-feira, 10/12/2026, 15h às 17h, "sem qualquer possibilidade de alteração". Classificados como aviso + lista/laboratório com prazo explícito; a 2ª etapa do TP (primeira menção nesta nota) foi adicionada a Tarefas > Execução, Mapa de aulas e Prazos e lacunas. Seguem em aberto: o valor da nota do Yan na 1ª etapa do Trabalho Prático, o valor da nota da P3 (realizada em 2026-12-03), a resposta ao e-mail do Yan de 2026-11-17 sobre horários de dúvidas da P2, e o conteúdo/formato de entrega da 2ª etapa do TP.
+
+<!-- fonte: Gmail educacional, e-mails de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Bom dia pessoal!\n\nAntes que vocês…\""; "Novo comunicado: \"Bom dia pessoal!\r\n\r\nSegue o comunicado…\""), postados em 2026-12-07 entre 07:23 e 11:07 BRT (10:24–14:08 UTC), coletados em 2026-12-08 -->
+
