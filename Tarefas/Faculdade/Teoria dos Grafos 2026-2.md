@@ -73,12 +73,14 @@ Responsável: [[USER|Yan Simmer]]
 - 2026-10-27 (postado 10:45 BRT): Maria Claudia Silva Boeres avisou que o feriado de 28/10 foi transferido para 30/10 (comunicado da UFES) e que a aula de 28/10 ocorreria normalmente.
 - 2026-11-10 (postado 17:21 BRT): Maria Claudia Silva Boeres avisou que a aula extra marcada para quinta, 12/11, não poderia ocorrer — coincide com a Jornada de Iniciação Científica, da qual ela precisa participar. Remarcou a aula de exercícios para segunda, 16/11 (início às 14:30h), e a **2ª prova para 18/11/2026** — data nova, que substitui a proposta anterior de 16/11 (aviso de 2026-10-20). Informou que a 2ª lista de exercícios seria entregue no dia seguinte, quarta, 11/11, quando terminaria a matéria da prova.
 - 2026-12-07 (postado 12:15 BRT): Maria Claudia Silva Boeres avisou que a UFES cancelou as atividades daquele dia por greve de ônibus; por isso postou as soluções das listas 6 e 7 (ver Tarefas > Estudo) e ofereceu atendimento online via Meet do Classroom, das 15h às 16h30 (já vencido na data desta coleta).
+- 2026-12-08 (postado 21:51 BRT): Maria Claudia Silva Boeres avisou que, considerando o último aviso da UFES, o dia seguinte (2026-12-09) continua sem aulas por conta da greve de ônibus. **Por isso, a 3ª prova de Teoria dos Grafos foi remarcada para segunda-feira, 14/12/2026, às 15h.** Primeira menção a uma "3ª prova" nesta disciplina — nenhum e-mail anterior havia citado uma prova além da 2ª (realizada em 18/11/2026).
 
 ## Prazos
 
 > [!question] Em aberto: nenhum prazo explícito apareceu nos e-mails consultados sobre as listas 1–4 de exercícios.
 
 - **2ª prova de Teoria dos Grafos — 18/11/2026.** Data confirmada no aviso de 2026-11-10, que substituiu a proposta anterior de 16/11/2026 (aviso de 2026-10-20).
+- **3ª prova de Teoria dos Grafos — segunda-feira, 14/12/2026, às 15h.** Confirmada no aviso de 2026-12-08, por conta da continuidade da greve de ônibus (sem aulas em 09/12/2026). Primeira vez que esta nota vê uma "3ª prova" desta disciplina.
 
 > [!question] Em aberto (2026-11-13): a 2ª lista de exercícios, que Maria Claudia Silva Boeres disse que entregaria em 11/11 (quarta), não chegou por e-mail até a coleta desta rotina — é possível que tenha sido publicada apenas no Google Sala de Aula sem notificação por e-mail, ou que o envio tenha atrasado.
 
@@ -443,5 +445,11 @@ Nenhum e-mail novo de Maria Claudia Silva Boeres nas últimas 24h. Segue sem che
 Um e-mail de Maria Claudia Silva Boeres nas últimas 24h (postado em 2026-12-07 12:15 BRT, fora da janela já coberta pela verificação de 2026-12-07): aviso no Google Sala de Aula informando que a UFES cancelou as atividades daquele dia por greve de ônibus, por isso ela postou as respostas dos exercícios das listas 6 e 7 no material "Listas de exercícios", e ofereceu atendimento online via Meet das 15h às 16h30. Classificado como material de estudo (soluções/gabaritos) combinado com aviso (motivo do cancelamento); adicionado a Tarefas > Estudo, Tarefas > Avisos e ao Mapa de aulas. Primeira vez que esta nota vê as listas de exercícios desta disciplina numeradas oficialmente pelo professor ("listas 6 e 7") — lacuna registrada no Mapa de aulas sobre a correspondência com as listas sem número já tracked. Seguem sem chegar: nota/feedback da 2ª prova (realizada em 18/11/2026) e a 2ª lista de exercícios prometida para 11/11/2026 (ambas as lacunas seguem em aberto).
 
 <!-- fonte: Gmail educacional, e-mail de Maria Claudia Silva Boeres no Google Sala de Aula ("Novo comunicado: \"Pessoal, boa tarde!\nEm função do aviso…\""), postado em 2026-12-07 12:15 BRT (15:16 UTC), coletado em 2026-12-08 -->
+
+## Atualização (2026-12-09)
+
+Um e-mail novo de Maria Claudia Silva Boeres nas últimas 24h (postado em 2026-12-08 21:51 BRT): aviso no Google Sala de Aula informando que, por conta do último aviso da UFES sobre a greve de ônibus, o dia seguinte (2026-12-09) continua sem aulas; por isso, **a 3ª prova de Teoria dos Grafos foi remarcada para segunda-feira, 14/12/2026, às 15h**. Classificado como aviso com impacto direto em prazo (data de prova); adicionado a Tarefas > Avisos e a Prazos. Não adicionado ao Mapa de aulas: prova é instrumento de avaliação, não aula/unidade de conteúdo (mesmo critério já usado para a 2ª prova). Primeira vez que esta nota vê menção a uma "3ª prova" nesta disciplina. Seguem sem chegar: nota/feedback da 2ª prova (realizada em 18/11/2026) e a 2ª lista de exercícios prometida para 11/11/2026 (ambas as lacunas seguem em aberto).
+
+<!-- fonte: Gmail educacional, e-mail de Maria Claudia Silva Boeres no Google Sala de Aula ("Novo comunicado: \"Queridos alunos,\r\nConsiderando o último…\""), postado em 2026-12-08 21:51 BRT (2026-12-09 00:52 UTC), coletado em 2026-12-09 -->
 
 

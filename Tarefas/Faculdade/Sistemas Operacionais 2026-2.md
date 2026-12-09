@@ -573,3 +573,9 @@ Dois e-mails de Luis Antonio de Souza Junior nas últimas 24h, ambos postados em
 
 <!-- fonte: Gmail educacional, e-mails de Luis Antonio de Souza Junior no Google Sala de Aula ("Novo comunicado: \"Bom dia pessoal!\n\nAntes que vocês…\""; "Novo comunicado: \"Bom dia pessoal!\r\n\r\nSegue o comunicado…\""), postados em 2026-12-07 entre 07:23 e 11:07 BRT (10:24–14:08 UTC), coletados em 2026-12-08 -->
 
+## Verificação (2026-12-09)
+
+Nenhum e-mail novo de Luis Antonio de Souza Junior nas últimas 24h. A 2ª etapa do Trabalho Prático segue marcada para quinta-feira, 10/12/2026, 15h às 17h — faltam 1 dia. Seguem em aberto: o valor da nota do Yan na 1ª etapa do Trabalho Prático, o valor da nota da P3 (realizada em 2026-12-03), a resposta ao e-mail do Yan de 2026-11-17 sobre horários de dúvidas da P2, e o conteúdo/formato de entrega da 2ª etapa do TP.
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-09, sem e-mails novos -->
+

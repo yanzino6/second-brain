@@ -305,3 +305,9 @@ Nenhum e-mail novo de Rosane Santos Caruso de Oliveira nas últimas 24h (busca c
 
 <!-- fonte: Gmail educacional, verificação em 2026-12-08, sem e-mails novos -->
 
+## Verificação (2026-12-09)
+
+Nenhum e-mail novo de Rosane Santos Caruso de Oliveira nas últimas 24h (busca cobriu from:portal.professor@ufes.br e from:rosanesco@gmail.com). Segue sem confirmação a nota/resultado da correção de prova vista em 13/11, e sem confirmação do conteúdo da lista de exercícios anunciada para 18/11 (lacunas registradas em 2026-11-14 e 2026-11-22).
+
+<!-- fonte: Gmail educacional, verificação em 2026-12-09, sem e-mails novos -->
+
