@@ -42,8 +42,16 @@ Responsável: [[USER|Yan Simmer]]
 - 2026-11-10 (postado 23:54 BRT, recebido em duplicata, 3 segundos de diferença): Rosane Santos Caruso de Oliveira avisou, via Portal do Professor/UFES (e-mail enviado também às quatro turmas de Lógica para Computação I e II), que haveria aulas no dia seguinte, 11/11 — sem especificar sala para LFA.
 - 2026-11-13 (postado 13:19 BRT, retificado às 13:26 BRT): Rosane Santos Caruso de Oliveira avisou, via Portal do Professor/UFES, que um grupo específico de estudantes — incluindo o Yan — deveria ver a correção de suas provas **naquele mesmo dia, 13/11**; os demais alunos da turma estavam dispensados. O primeiro e-mail saiu com o assunto errado ("Aula de amanhã"); a retificação (assunto "Aula de hoje") corrige apenas o título, repetindo a mesma lista de nomes e instrução. **Aviso já vencido na data desta coleta (2026-11-14).**
 - 2026-11-17 (postado 11:28 BRT): Rosane Santos Caruso de Oliveira avisou, via Portal do Professor/UFES, que no dia seguinte (18/11) haveria uma nova lista de exercícios, cuja correção abriria a aula, seguida da continuação da correção das provas ("Em seguida continuaremos a mostra de correção das provas"). O e-mail não traz o conteúdo da nova lista nem confirma nota/resultado da prova para o Yan.
+- 2026-12-09 (postado 11:25 BRT, recebido em duplicata com 3 segundos de diferença — mesmo padrão de duplicação já visto nesta disciplina): Rosane Santos Caruso de Oliveira avisou, via Portal do Professor/UFES, que estaria disponível na sala 2 do CT13, das 13:30h às 15h, para mostrar a correção das provas a quem morasse perto ou pudesse comparecer; disse que enviaria no dia seguinte (10/12) as notas da segunda prova pelo Portal do Professor, já informando quem ficaria em prova final; e lembrou que **a prova final está marcada para 16/12/2026.** Primeira vez que esta nota vê uma "segunda prova" e uma "prova final" citadas nesta disciplina — nenhum e-mail anterior havia mencionado essas avaliações (ver lacunas em Prazos e lacunas).
+- 2026-12-09 (postado 11:51 BRT, mesmo thread, mensagem adicional): Rosane Santos Caruso de Oliveira avisou mudança de sala para a mostra de correção — estaria no CT7, sala 21, em vez do CT13 sala 2 informado na mensagem anterior; orientou bater na janela da secretaria caso a porta de vidro da entrada do prédio estivesse fechada.
 
 ## Prazos e lacunas
+
+- **Prova final de LFA — marcada para 16/12/2026.** Primeira confirmação desta data nesta nota; mencionada de passagem no aviso de 2026-12-09 sobre a mostra de correção de provas.
+
+> [!question] Em aberto (2026-12-10): o aviso de 2026-12-09 menciona uma "segunda prova" de LFA, cuja nota seria enviada em 10/12/2026 pelo Portal do Professor — mas nenhum e-mail anterior desta nota registrou a existência, a data ou o conteúdo dessa segunda prova (a única prova registrada até aqui é a "primeira avaliação", realizada em 04/11/2026). Não é possível confirmar se houve prova entre 04/11 e 09/12 sem abrir o Google Sala de Aula ou o Portal do Professor diretamente.
+
+> [!question] Em aberto (2026-12-10): a nota da segunda prova, prometida para ser enviada em 10/12/2026 (hoje, na data desta coleta), não chegou em nenhum e-mail até o momento desta coleta.
 
 > [!question] Em aberto: nenhum prazo explícito apareceu nos e-mails consultados.
 
@@ -310,4 +318,10 @@ Nenhum e-mail novo de Rosane Santos Caruso de Oliveira nas últimas 24h (busca c
 Nenhum e-mail novo de Rosane Santos Caruso de Oliveira nas últimas 24h (busca cobriu from:portal.professor@ufes.br e from:rosanesco@gmail.com). Segue sem confirmação a nota/resultado da correção de prova vista em 13/11, e sem confirmação do conteúdo da lista de exercícios anunciada para 18/11 (lacunas registradas em 2026-11-14 e 2026-11-22).
 
 <!-- fonte: Gmail educacional, verificação em 2026-12-09, sem e-mails novos -->
+
+## Atualização (2026-12-10)
+
+Um aviso novo de Rosane Santos Caruso de Oliveira nas últimas 24h, via Portal do Professor/UFES (thread "Mostra da correção das provas", 3 mensagens: duas idênticas postadas em 2026-12-09 11:25 BRT com 3 segundos de diferença, e uma terceira em 11:51 BRT com atualização de sala). Conteúdo: disponibilidade para mostrar correção de provas (sala 2 do CT13, 13:30h–15h, depois corrigida para CT7 sala 21); promessa de enviar, em 10/12 (hoje), as notas da segunda prova pelo Portal do Professor; e **confirmação de que a prova final está marcada para 16/12/2026**. Classificado como aviso (sem ação de estudo/entrega de conteúdo novo); adicionado a Tarefas > Avisos. Não adicionado ao Mapa de aulas: é logística de correção de prova e calendário de avaliação, não aula/unidade de conteúdo. Primeira vez que esta nota vê menção a uma "segunda prova" e a uma "prova final" nesta disciplina — ambas as lacunas (existência/data da segunda prova; nota da segunda prova, prometida para hoje) registradas em Prazos e lacunas. Busca geral na caixa de entrada (`newer_than:1d`) e busca dedicada por remetente (classroom.google.com, portal.professor@ufes.br, rosanesco@gmail.com) confirmaram que não há outros e-mails relevantes no período.
+
+<!-- fonte: Gmail educacional, e-mail institucional via Portal do Professor/UFES ("Mostra da correção das provas"), remetente portal.professor@ufes.br em nome de Rosane Santos Caruso de Oliveira, postado em 2026-12-09 entre 11:25 e 11:51 BRT (14:25–14:51 UTC), coletado em 2026-12-10 -->
 
